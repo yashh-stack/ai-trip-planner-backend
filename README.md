@@ -38,7 +38,7 @@ The frontend uses `/api/v1/itinerary/generate`. The older README’s async-only 
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/Yashsh101/ai-trip-planner-backend.git
+git clone https://github.com/yashh-stack/ai-trip-planner-backend.git
 cd ai-trip-planner-backend
 npm ci
 ```

@@ -1,10 +1,6 @@
 import dotenv from "dotenv";
 dotenv.config();
 
-console.log("ENV CHECK:", {
-  GEMINI: process.env.GEMINI_API_KEY,
-  FIREBASE_PROJECT_ID: process.env.FIREBASE_PROJECT_ID,
-});
 import { createApp } from './app';
 import { config } from './config';
 import { logger } from './middleware/logger';

@@ -7,6 +7,7 @@ import { httpLogger } from './middleware/logger';
 import { apiRateLimiter } from './middleware/rateLimiter';
 import { requestIdMiddleware } from './middleware/requestId';
 import { routes } from './routes';
+import { healthRouter } from './routes/health.route';
 
 export function createApp() {
   const app = express();
@@ -19,6 +20,7 @@ export function createApp() {
   app.use(apiMetricsMiddleware);
   app.use(apiRateLimiter);
 
+  app.use('/health', healthRouter);
   app.use('/api/v1', routes);
   app.use('/api', routes);
   app.use(errorHandler);
